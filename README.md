@@ -2,7 +2,7 @@
 
 A 2D 8 ball pool game built with JavaScript and HTML5 Canvas. I built this while following tutorials to learn how elastic collisions work in 2D by actually implementing them.
 
-![Screenshot](screenshot.png)
+![Screenshot](Screenshot.png)
 
 ## Features
 - Two-player turn-based gameplay (Red vs Yellow)
